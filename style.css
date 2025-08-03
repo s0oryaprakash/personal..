@@ -1,0 +1,151 @@
+
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #111827;
+            color: #1f2937; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+        }
+
+        
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #111827; 
+                color: #f9fafb; /
+            }
+
+            .profile-card {
+                background-color: #1f2937;
+            }
+
+            .profile-card h1 {
+                color: #f9fafb;
+            }
+            .profile-card .subtitle {
+                color: #9ca3af;
+            }
+            .profile-card .section-title {
+                color: #818cf8; 
+            }
+            .profile-card .bio-text {
+                color: #d1d5db;
+            }
+            .profile-card .skill-tag {
+                background-color: #374151; 
+                color: #d1d5db;
+            }
+            .profile-card .connection-icon {
+                color: #9ca3af;
+            }
+            .profile-card .connection-icon:hover {
+                color: #818cf8;
+            }
+        }
+
+        .profile-card {
+            background-color:   #01fd94;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            max-width: 24rem;
+            width: 100%;
+            padding: 2rem;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .profile-card:hover {
+            transform: scale(1.05);
+        }
+
+        
+        .profile-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .profile-picture {
+            width: 8rem;
+            height: 8rem;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #6366f1; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-header h1 {
+            font-size: 1.875rem; 
+            margin-top: 1rem;
+            margin-bottom: 0;
+        }
+
+        .profile-header .subtitle {
+            font-size: 0.875rem; 
+            color: #6b7280; 
+        }
+
+        
+        .bio-section {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.25rem; 
+            font-weight: 600;
+            color: rgb(0, 26, 130);
+        }
+
+        .bio-text {
+            font-size: 0.875rem; 
+            line-height: 1.625; 
+            color: #374151; 
+            text-align: justify;
+        }
+
+        
+        .skills-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background-color: #e5e7eb; 
+            color: #374151;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px; /
+            font-size: 0.75rem; 
+        }
+        
+
+       /
+        .connections-section {
+            text-align: center;
+        }
+
+        .connection-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .connection-icon {
+            color: #6b7280; 
+            transition: color 0.2s ease-in-out;
+            width: 1.5rem; 
+            height: 1.5rem; 
+        }
+
+        .connection-icon:hover {
+            color: #6366f1; 
+        }
